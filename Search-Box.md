@@ -18,5 +18,3 @@
 ## Testing 
 
 This page will be tested using the 'unittest' module in python.
-
-## Common Understanding
